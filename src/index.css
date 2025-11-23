@@ -1,0 +1,56 @@
+/* Обнуление отступов и базовые стили */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa; /* светлый фон для всего приложения */
+}
+
+/* Контейнер приложения */
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+.bg-primary {
+  background-color: #0d6efd !important; /* цвет Bootstrap primary */
+  color: #fff;
+  text-align: center;
+  border-radius: 10px;
+}
+
+/* Карточки товаров */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Кнопки */
+.btn {
+  min-width: 50px;
+  font-weight: bold;
+}
+
+/* Заголовки карточек */
+.card h4 {
+  margin-bottom: 15px;
+  color: #343a40; /* темный текст для заголовков */
+}
+
+/* Количество товара */
+.card p {
+  margin: 5px 0;
+  font-size: 1rem;
+}
+
